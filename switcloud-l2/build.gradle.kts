@@ -91,8 +91,6 @@ dependencies {
 
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0")
-    androidTestImplementation("io.mockk:mockk-android:1.14.9")
-    androidTestImplementation("io.github.z4kn4fein:semver:3.0.0")
 
     /* Coroutines */
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
