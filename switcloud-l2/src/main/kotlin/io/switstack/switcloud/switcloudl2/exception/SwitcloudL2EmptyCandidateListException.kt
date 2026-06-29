@@ -5,4 +5,4 @@ package io.switstack.switcloud.switcloudl2.exception
  *
  * @constructor Creates a SwitcloudL2 specific exception.
  */
-open class SwitcloudL2EmptyCandidateListException(message: String) : Exception(message)
+open class SwitcloudL2EmptyCandidateListException(message: String) : SwitcloudL2Exception(message)

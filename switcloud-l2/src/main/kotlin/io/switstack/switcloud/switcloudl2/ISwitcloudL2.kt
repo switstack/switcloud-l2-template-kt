@@ -1,6 +1,5 @@
 package io.switstack.switcloud.switcloudl2
 
-import android.app.Activity
 import io.switstack.switcloud.switcloudl2.helpers.SystemInfo
 import kotlinx.coroutines.flow.SharedFlow
 
@@ -13,12 +12,6 @@ interface ISwitcloudL2 {
      * User info raised by moka
      */
     val userInfo: SharedFlow<ByteArray>
-
-    /**
-     * Set activity to allow access to NFC adapter
-     *
-     */
-    fun setActivity(activity: Activity)
 
     /**
      * Gets system information.
@@ -60,21 +53,17 @@ interface ISwitcloudL2 {
     fun vcard(): IVirtualCard?
 
     /**
-     * Performs a cancellation of card detection.
-     *
-     * Warning : this function is only available in following flavors :
-     *  - mokaStd
-     *  - mokaFsec
-     *  - mokaVepl
-     * 
-     * For mokaDsec flavor, if this behavior is required, integrators have to
-     * implement their own cancellation detection method.
+     * Cancels the polling.
      *
      */
-    fun cancelCardDetection()
+    fun setPollingCancelled(cancelled: Boolean)
 
     /**
      * Register delegated security callbacks for JNI access.
      */
-    fun registerCallbacks(rdrCallback: IRdrCallback, rngCallback: IRngCallback, odaCallback: IOdaCallback)
+    fun registerCallbacks(
+        rdrCallback: IRdrCallback,
+        rngCallback: IRngCallback,
+        sredCallback: ISredCallback
+    )
 }

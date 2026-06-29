@@ -1,5 +1,6 @@
 package io.switstack.switcloud.switcloudl2
 
+import io.switstack.switcloud.switcloudl2.helpers.CardStatus
 import io.switstack.switcloud.switcloudl2.helpers.CardInterfaceOrErrorType
 
 /**
@@ -111,7 +112,7 @@ interface IRdrCallback {
      *
      * Throws is something goes wrong;
      */
-    fun powerOff(): Int
+    fun powerOff()
 
     /**
      * Returns the current card status.
@@ -126,8 +127,6 @@ interface IRdrCallback {
      * @brief Returns card insertion state.
      *
      * @note Contact only.
-     *
-     * @param status Card status.
      *
      * @return 1 if card is inserted, 0 otherwise.
      */

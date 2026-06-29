@@ -1,5 +1,6 @@
 package io.switstack.switcloud.switcloudl2
 
+import io.switstack.switcloud.switcloudl2.exception.SwitcloudL2Exception
 import io.switstack.switcloud.switcloudl2.helpers.CardInterfaceOrErrorType
 
 /**
