@@ -6,5 +6,4 @@ package io.switstack.switcloud.switcloudl2.exception
  * @constructor Creates a SwitcloudL2 transaction interrupted exception. Can be
  * raised throughout the whole transaction, including polling.
  */
-class SwitcloudL2InterruptedException(message: String) :
-    SwitcloudL2Exception(message)
+class SwitcloudL2InterruptedException(message: String) : SwitcloudL2Exception(message)

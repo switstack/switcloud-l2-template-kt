@@ -1,5 +1,6 @@
 package io.switstack.switcloud.switcloudl2
 
+import io.switstack.switcloud.switcloudl2.exception.SwitcloudL2Exception
 import io.switstack.switcloud.switcloudl2.helpers.CardInterfaceOrErrorType
 
 /**
@@ -10,7 +11,7 @@ interface IGla {
     /**
      * Configures entry point's data model.
      *
-     * @param [in] config Entry point data model.
+     * @param [config] config Entry point data model.
      *
      *     | Tag      | Description                                            |
      *     | :------- | :----------------------------------------------------- |
@@ -41,7 +42,7 @@ interface IGla {
      *     |      |          | {TLV}* | See kernel identifier's specifications |
      * @throws [SwitcloudL2Exception]
      */
-    fun addCombination(ccombination: ByteArray)
+    fun addCombination(combination: ByteArray)
 
     /**
      * Performs pre-processing on the registered kernels (Entry Point Start A).
@@ -87,7 +88,7 @@ interface IGla {
     /**
      * Performs protocol activation (Entry Point Start B).
      *
-     * @param [in] data as following:
+     * @param [data] data as following:
      *        <table>
      *        <caption id="issuer_data">Issuer Data</caption>
      *        <tr><th>Tag      <th>Description
@@ -132,7 +133,7 @@ interface IGla {
     /**
      * Performs kernel activation (Entry Point Start D).
      *
-     * @param [in] data DET signal as following:
+     * @param [data] data DET signal as following:
      *        <table>
      *        <caption id="det_signal">DET Signal</caption>
      *        <tr><th>Tag      <th>Description
@@ -195,7 +196,7 @@ interface IGla {
      *     | 0x9F41   | Transaction sequence counter       |
      *     | 0xDFA56  | Forced online                      |
      * @return Initiation data (TBD).
-     * @throw [SwitcloudL2Exception]
+     * @throws [SwitcloudL2Exception]
      */
     fun initiateCardProcessing(data: ByteArray): ByteArray
 

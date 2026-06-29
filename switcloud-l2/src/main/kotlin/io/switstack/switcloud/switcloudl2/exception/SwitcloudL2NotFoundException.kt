@@ -1,7 +1,7 @@
 package io.switstack.switcloud.switcloudl2.exception
 
 /**
- * SwitcloudL2 base exception class.
+ * SwitcloudL2 not found exception class.
  *
  * @constructor Creates a SwitcloudL2 card presentation timeout exception.
  */
