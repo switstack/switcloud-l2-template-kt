@@ -12,8 +12,9 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven("https://maven.pkg.jetbrains.space/public/p/kotlinx-html/maven")
+        maven("https://public-nexus.switstack.io/repository/switstack-mvn")
     }
 }
 
 rootProject.name = "switcloud-l2-template"
-include(":switcloud-l2")
+include(":switcloud-l2-template")
